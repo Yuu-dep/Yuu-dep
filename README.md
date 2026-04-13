@@ -1,5 +1,4 @@
-## Hi there 👋
-
+## Bye there!!
 <!--
 **Yuu-dep/Yuu-dep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
